@@ -1,0 +1,1 @@
+Just a note. This is not the official minecraft server source. This is the source of Bukkit.
